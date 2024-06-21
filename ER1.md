@@ -1,6 +1,8 @@
 
 # ER1
 
+![image](https://github.com/rtv416/spotify-song-recommender/assets/101907508/c2cc4ee2-5a51-4bfc-9978-290baac60d91)
+
 
 ### User Table
 
