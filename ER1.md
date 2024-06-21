@@ -1,6 +1,3 @@
-Sure! Below is the complete information in Markdown format, suitable for your GitHub wiki.
-
----
 
 # ER1
 
