@@ -1,7 +1,6 @@
 
 # ER1
 
-## Step-by-Step Guide to Creating and Populating Tables
 
 ### User Table
 
