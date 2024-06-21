@@ -2,6 +2,9 @@
 
 # ER2
 
+![image](https://github.com/rtv416/spotify-song-recommender/assets/101907508/90c40577-e577-4525-ad5b-4b104c922feb)
+
+
 ### User Table
 
 **SQL Code to Create User Table:**
