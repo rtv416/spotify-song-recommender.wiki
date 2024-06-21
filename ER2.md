@@ -1,10 +1,6 @@
-Sure! Below is the complete information in Markdown format, suitable for your GitHub wiki.
 
----
 
 # ER2
-
-## Step-by-Step Guide to Creating and Populating Tables
 
 ### User Table
 
